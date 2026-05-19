@@ -2,6 +2,11 @@
 
     <uses-permission android:name="android.permission.INTERNET" />
 
+    <!-- Declaration de la fonctionnalite IR (non requise pour l'installation) -->
+    <uses-feature
+        android:name="android.hardware.consumerir"
+        android:required="false" />
+
     <application
       android:name=".MainApplication"
       android:label="@string/app_name"
